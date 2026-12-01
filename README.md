@@ -13,8 +13,8 @@ The tube in the middle is used to represent where the actual launch mechanism wo
 
 # Bill of Materials (BOM)
 
-| Item | Qty | Supplier | Cost/item | Total Cost | Link |
-|---|---:|---|---:|---:|---|
-| Nema 17 Stepper Motor | 1 | STEPPERONLINE | $25.99 | $25.99 | [Amazon](https://www.amazon.com/gp/product/B0B38GHRH8/ref=ox_sc_act_title_1?smid=AWQBCGWISS7BL&th=1) |
-| Estimated total shipping | — | — | — | $0.00 | — |
-| **Total** | | | | **$25.99** | |
+| Item                   | Qty | Supplier       | Cost/item | Total Cost | Link |
+|------------------------|-----|----------------|-----------|------------|------|
+| Nema 17 Stepper Motor  | 1   | STEPPERONLINE  | $25.99    | $25.99     | [Link](https://www.amazon.com/gp/product/B0B38GHRH8/ref=ox_sc_act_title_1?smid=AWQBCGWISS7BL&th=1) |
+| Filament               | 1   | Me             | $0.01     | $0.01      | N/A |
+| Estimated total shipping | 1 | —              | —         | $0.00      | — |
